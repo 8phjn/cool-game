@@ -1,0 +1,21 @@
+body {
+  margin: 0;
+  background: linear-gradient(to bottom right, #1e3c72, #2a5298);
+  color: white;
+  text-align: center;
+  font-family: 'Prompt', sans-serif;
+}
+
+h1 {
+  margin: 10px;
+  color: #f1c40f;
+  text-shadow: 0 0 10px #fff;
+}
+
+#game {
+  margin: auto;
+  width: 800px;
+  height: 600px;
+  border: 3px solid #fff;
+  box-shadow: 0 0 20px #00ffff;
+}
